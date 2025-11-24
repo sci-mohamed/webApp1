@@ -1,0 +1,70 @@
+# =========================
+# .NET / Visual Studio
+# =========================
+
+# Build results
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet packages
+packages/
+*.nupkg
+
+# =========================
+# IDE & Editors
+# =========================
+
+# VS Code
+.vscode/
+
+# JetBrains Rider
+.idea/
+
+# =========================
+# OS Files
+# =========================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+nul
+
+# macOS
+.DS_Store
+
+# =========================
+# Project Specific
+# =========================
+
+# User secrets (لو بتستخدم secrets.json)
+secrets.json
+
+# Environment files (فيها معلومات حساسة)
+.env
+*.env
+
+# Log files
+*.log
+logs/
+
+# =========================
+# Temporary Files
+# =========================
+*.tmp
+*.temp
+*.cache
+
+# =========================
+# Publish Output
+# =========================
+publish/
